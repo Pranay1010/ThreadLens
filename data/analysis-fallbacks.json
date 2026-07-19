@@ -1,0 +1,77 @@
+{
+  "gold-price-outlook": {
+    "category": "finance",
+    "title": "Gold Price Outlook",
+    "entities": [
+      {
+        "name": "Gold",
+        "type": "commodity",
+        "symbol": "XAU"
+      }
+    ],
+    "summary": "The conversation reviewed gold prices, the market outlook, downside scenarios, support levels, and buying physical gold bars.",
+    "discussionPoints": [
+      "Reviewed the current gold price and its main market drivers",
+      "Compared bullish and bearish analyst expectations",
+      "Discussed possible support levels during a pullback",
+      "Considered the tradeoffs of buying Costco gold bars",
+      "Asked whether gold prices could fall further"
+    ],
+    "suggestedWidget": "market",
+    "confidence": 0.96
+  },
+  "nvidia-valuation": {
+    "category": "finance",
+    "title": "NVIDIA Valuation Check",
+    "entities": [
+      {
+        "name": "NVIDIA",
+        "type": "equity",
+        "symbol": "NVDA"
+      }
+    ],
+    "summary": "The conversation evaluated NVIDIA beyond its headline valuation multiple and identified signals that could weaken the growth thesis.",
+    "discussionPoints": [
+      "Looked beyond the headline price-to-earnings ratio",
+      "Considered data-center growth and margin normalization",
+      "Reviewed customer concentration and hyperscaler spending",
+      "Identified operational warning signs for the growth thesis"
+    ],
+    "suggestedWidget": "market",
+    "confidence": 0.95
+  },
+  "index-fund-comparison": {
+    "category": "finance",
+    "title": "Index Fund Comparison",
+    "entities": [],
+    "summary": "The conversation compared total-market and S&P 500 index funds for a long-term portfolio.",
+    "discussionPoints": [
+      "Compared total-market and S&P 500 exposure",
+      "Reviewed differences in company-size diversification",
+      "Discussed expense ratios and tax efficiency",
+      "Explained why holding both funds adds limited diversification"
+    ],
+    "suggestedWidget": "none",
+    "confidence": 0.91
+  },
+  "tesla-earnings": {
+    "category": "finance",
+    "title": "Tesla Earnings Notes",
+    "entities": [
+      {
+        "name": "Tesla",
+        "type": "equity",
+        "symbol": "TSLA"
+      }
+    ],
+    "summary": "The conversation created a reusable checklist for evaluating Tesla earnings beyond vehicle deliveries.",
+    "discussionPoints": [
+      "Reviewed automotive gross margin excluding credits",
+      "Considered pricing, inventory, and free cash flow",
+      "Evaluated energy-storage growth and margins",
+      "Created a reusable earnings-review checklist"
+    ],
+    "suggestedWidget": "market",
+    "confidence": 0.95
+  }
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "name": "Gold",
+    "symbol": "XAU",
+    "currency": "USD",
+    "price": 3387.2,
+    "change": 24.6,
+    "changePercent": 0.73,
+    "history": [
+      { "date": "2026-07-12", "value": 3318.4 },
+      { "date": "2026-07-13", "value": 3336.8 },
+      { "date": "2026-07-14", "value": 3329.5 },
+      { "date": "2026-07-15", "value": 3354.1 },
+      { "date": "2026-07-16", "value": 3346.7 },
+      { "date": "2026-07-17", "value": 3362.6 },
+      { "date": "2026-07-18", "value": 3387.2 }
+    ],
+    "updatedAt": "2026-07-18T22:45:00.000Z",
+    "source": "mock"
+  },
+  {
+    "name": "Silver",
+    "symbol": "XAG",
+    "currency": "USD",
+    "price": 56.37,
+    "change": 0.82,
+    "changePercent": 1.48,
+    "history": [
+      { "date": "2026-07-12", "value": 53.84 },
+      { "date": "2026-07-13", "value": 54.31 },
+      { "date": "2026-07-14", "value": 53.96 },
+      { "date": "2026-07-15", "value": 54.88 },
+      { "date": "2026-07-16", "value": 55.12 },
+      { "date": "2026-07-17", "value": 55.55 },
+      { "date": "2026-07-18", "value": 56.37 }
+    ],
+    "updatedAt": "2026-07-18T22:45:00.000Z",
+    "source": "mock"
+  },
+  {
+    "name": "NVIDIA",
+    "symbol": "NVDA",
+    "currency": "USD",
+    "price": 183.45,
+    "change": 2.31,
+    "changePercent": 1.28,
+    "history": [
+      { "date": "2026-07-12", "value": 176.82 },
+      { "date": "2026-07-13", "value": 178.14 },
+      { "date": "2026-07-14", "value": 177.63 },
+      { "date": "2026-07-15", "value": 180.22 },
+      { "date": "2026-07-16", "value": 179.88 },
+      { "date": "2026-07-17", "value": 181.14 },
+      { "date": "2026-07-18", "value": 183.45 }
+    ],
+    "updatedAt": "2026-07-18T20:00:00.000Z",
+    "source": "mock"
+  },
+  {
+    "name": "Tesla",
+    "symbol": "TSLA",
+    "currency": "USD",
+    "price": 326.1,
+    "change": -4.25,
+    "changePercent": -1.29,
+    "history": [
+      { "date": "2026-07-12", "value": 337.8 },
+      { "date": "2026-07-13", "value": 334.5 },
+      { "date": "2026-07-14", "value": 338.2 },
+      { "date": "2026-07-15", "value": 332.7 },
+      { "date": "2026-07-16", "value": 329.4 },
+      { "date": "2026-07-17", "value": 330.35 },
+      { "date": "2026-07-18", "value": 326.1 }
+    ],
+    "updatedAt": "2026-07-18T20:00:00.000Z",
+    "source": "mock"
+  }
+]

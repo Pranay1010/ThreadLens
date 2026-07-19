@@ -1,0 +1,13 @@
+[
+  {
+    "id": "stocks",
+    "name": "Stocks",
+    "description": "Market research and investing conversations",
+    "conversationIds": [
+      "gold-price-outlook",
+      "nvidia-valuation",
+      "index-fund-comparison",
+      "tesla-earnings"
+    ]
+  }
+]
