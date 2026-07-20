@@ -15,6 +15,8 @@ The repository contains all six MVP phases:
 - Stocks project with four selectable local conversation fixtures
 - Gold price outlook conversation selected by default
 - Reusable contextual widget renderer with loading, empty, and error states
+- Compact finance, software, travel, and job-search widget variants selected from conversation analysis
+- Flight selections with a confirmed departure date and time become live travel-tile countdowns
 - Validated market-data adapter with a realistic mock provider
 - Conversation-specific quote, daily movement, last-updated time, and seven-day SVG trend chart
 - Dynamic market context that follows the selected history and the latest searched entity
@@ -37,7 +39,7 @@ The repository contains all six MVP phases:
 1. Open the default **Gold price outlook** conversation and point out the live contextual widget.
 2. Expand or collapse the **Conversation Index** to show the validated structured analysis.
 3. Choose **What support levels did we discuss?** and submit it to demonstrate grounded Q&A.
-4. Switch to **NVIDIA valuation check** to show that the analysis, index, suggested prompts, and widget state all change with the conversation.
+4. Switch to **ThreadLens release planning**, **Tokyo trip plan**, or **Product design interview** to show the software, travel, and job-search tiles in the same compact widget space.
 5. Narrow the browser to a mobile width and open the project navigation to demonstrate the responsive layout.
 
 The app labels mocked data and fixture-generated output clearly. With an OpenAI key configured, the header and generated content badges switch to the live GPT-5.6 state.

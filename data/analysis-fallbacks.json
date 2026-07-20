@@ -18,6 +18,7 @@
       "Asked whether gold prices could fall further"
     ],
     "suggestedWidget": "market",
+    "widgetData": { "type": "market" },
     "confidence": 0.96
   },
   "nvidia-valuation": {
@@ -38,6 +39,7 @@
       "Identified operational warning signs for the growth thesis"
     ],
     "suggestedWidget": "market",
+    "widgetData": { "type": "market" },
     "confidence": 0.95
   },
   "index-fund-comparison": {
@@ -52,6 +54,7 @@
       "Explained why holding both funds adds limited diversification"
     ],
     "suggestedWidget": "none",
+    "widgetData": { "type": "none" },
     "confidence": 0.91
   },
   "tesla-earnings": {
@@ -72,6 +75,96 @@
       "Created a reusable earnings-review checklist"
     ],
     "suggestedWidget": "market",
+    "widgetData": { "type": "market" },
     "confidence": 0.95
+  },
+  "release-planning": {
+    "category": "software",
+    "title": "ThreadLens Release Plan",
+    "entities": [{ "name": "ThreadLens", "type": "other", "symbol": null }],
+    "summary": "The conversation planned the ThreadLens MVP release, tracked the remaining blocker, and agreed on the demo scope.",
+    "discussionPoints": [
+      "Set the MVP release milestone",
+      "Confirmed the conversation index and contextual widget scope",
+      "Identified mobile polish as the remaining blocker",
+      "Decided to use fixture fallbacks for the demo"
+    ],
+    "suggestedWidget": "software",
+    "widgetData": {
+      "type": "software",
+      "milestone": "Hackathon demo",
+      "progress": 80,
+      "blockers": ["Mobile polish"],
+      "completedTasks": ["Market widget", "Conversation index"],
+      "recentDecisions": ["Use fixtures when live data fails"]
+    },
+    "confidence": 0.96
+  },
+  "tokyo-trip": {
+    "category": "travel",
+    "title": "Tokyo Trip Plan",
+    "entities": [{ "name": "Tokyo", "type": "other", "symbol": null }],
+    "summary": "The conversation organized a Tokyo trip, including the departure flight, hotel, and first-day itinerary.",
+    "discussionPoints": [
+      "Confirmed Tokyo as the destination",
+      "Reviewed the departure flight",
+      "Selected a Shinjuku hotel",
+      "Planned the first-day itinerary"
+    ],
+    "suggestedWidget": "travel",
+    "widgetData": {
+      "type": "travel",
+      "destination": "Tokyo, Japan",
+      "weather": "72°F · Clear",
+      "tripCountdown": "Trip in 18 days",
+      "flightStatus": "JL 11 · Scheduled",
+      "hotel": "Shinjuku Granbell",
+      "departureAt": null
+    },
+    "confidence": 0.95
+  },
+  "product-design-interview": {
+    "category": "job",
+    "title": "Product Design Interview",
+    "entities": [{ "name": "Northstar", "type": "other", "symbol": null }],
+    "summary": "The conversation prepared for a product design interview, updated the case-study resume, and listed preparation actions.",
+    "discussionPoints": [
+      "Reached the portfolio interview stage",
+      "Scheduled the next interview",
+      "Updated the case-study resume version",
+      "Listed preparation action items"
+    ],
+    "suggestedWidget": "job",
+    "widgetData": {
+      "type": "job",
+      "stage": "Portfolio interview",
+      "upcomingInterview": "Thu · 10:00 AM",
+      "resumeVersion": "Resume v3.2",
+      "actionItems": ["Rehearse case study", "Prepare product critique"]
+    },
+    "confidence": 0.95
+  },
+  "dfw-rdu-flight": {
+    "category": "travel",
+    "title": "DFW to Raleigh flight",
+    "entities": [{ "name": "Raleigh-Durham (RDU)", "type": "other", "symbol": null }],
+    "summary": "The conversation selected the first available American Airlines flight from Dallas/Fort Worth to Raleigh-Durham and confirmed its departure time.",
+    "discussionPoints": [
+      "Confirmed DFW as the departure airport",
+      "Selected Raleigh-Durham as the destination",
+      "Chose the first available Monday flight",
+      "Added a live departure countdown"
+    ],
+    "suggestedWidget": "travel",
+    "widgetData": {
+      "type": "travel",
+      "destination": "Raleigh-Durham (RDU)",
+      "weather": "Live weather not checked",
+      "tripCountdown": "Countdown active",
+      "flightStatus": "AA2366 · Selected",
+      "hotel": "Not discussed",
+      "departureAt": "2026-07-20T07:00:00-05:00"
+    },
+    "confidence": 0.97
   }
 }

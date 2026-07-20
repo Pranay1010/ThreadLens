@@ -138,5 +138,53 @@
         "createdAt": "2026-07-08T13:27:00.000Z"
       }
     ]
+  },
+  {
+    "id": "release-planning",
+    "projectId": "stocks",
+    "title": "ThreadLens release planning",
+    "updatedAt": "2026-07-18T16:30:00.000Z",
+    "messages": [
+      { "id": "release-1", "role": "user", "content": "What still needs to happen before the ThreadLens hackathon demo?", "createdAt": "2026-07-18T16:10:00.000Z" },
+      { "id": "release-2", "role": "assistant", "content": "The market widget and conversation index are complete. Mobile polish is the remaining blocker before the demo milestone.", "createdAt": "2026-07-18T16:15:00.000Z" },
+      { "id": "release-3", "role": "user", "content": "What did we decide about live data if an API is unavailable?", "createdAt": "2026-07-18T16:25:00.000Z" },
+      { "id": "release-4", "role": "assistant", "content": "Use realistic fixture data so the demo remains dependable, while clearly labeling it when the live lookup cannot be verified.", "createdAt": "2026-07-18T16:30:00.000Z" }
+    ]
+  },
+  {
+    "id": "tokyo-trip",
+    "projectId": "stocks",
+    "title": "Tokyo trip plan",
+    "updatedAt": "2026-07-17T12:15:00.000Z",
+    "messages": [
+      { "id": "tokyo-1", "role": "user", "content": "Help me organize our Tokyo trip in 18 days. We are flying JAL 11 and staying at the Shinjuku Granbell.", "createdAt": "2026-07-17T12:00:00.000Z" },
+      { "id": "tokyo-2", "role": "assistant", "content": "I would keep the first day light: check in, walk Shinjuku, and save one flexible reservation for dinner. Your flight is currently scheduled.", "createdAt": "2026-07-17T12:05:00.000Z" },
+      { "id": "tokyo-3", "role": "user", "content": "What details should I keep handy when we reopen this plan?", "createdAt": "2026-07-17T12:10:00.000Z" },
+      { "id": "tokyo-4", "role": "assistant", "content": "Keep the trip countdown, current Tokyo weather, JAL 11 flight status, Shinjuku Granbell booking, and first-day itinerary together.", "createdAt": "2026-07-17T12:15:00.000Z" }
+    ]
+  },
+  {
+    "id": "product-design-interview",
+    "projectId": "stocks",
+    "title": "Product design interview",
+    "updatedAt": "2026-07-16T18:45:00.000Z",
+    "messages": [
+      { "id": "job-1", "role": "user", "content": "I reached the portfolio interview stage with Northstar. The interview is Thursday at 10 AM.", "createdAt": "2026-07-16T18:20:00.000Z" },
+      { "id": "job-2", "role": "assistant", "content": "Great. Use resume v3.2 with the revised case study and rehearse a concise story for the tradeoffs in your strongest project.", "createdAt": "2026-07-16T18:30:00.000Z" },
+      { "id": "job-3", "role": "user", "content": "What are my most important prep actions?", "createdAt": "2026-07-16T18:40:00.000Z" },
+      { "id": "job-4", "role": "assistant", "content": "Rehearse the case study, prepare a product critique, confirm the interview link, and keep resume v3.2 ready to send.", "createdAt": "2026-07-16T18:45:00.000Z" }
+    ]
+  },
+  {
+    "id": "dfw-rdu-flight",
+    "projectId": "stocks",
+    "title": "DFW to Raleigh flight",
+    "updatedAt": "2026-07-19T17:36:00.000Z",
+    "messages": [
+      { "id": "flight-1", "role": "user", "content": "I need an upcoming flight from DFW to Raleigh-Durham (RDU).", "createdAt": "2026-07-19T17:20:00.000Z" },
+      { "id": "flight-2", "role": "assistant", "content": "For Monday, July 20, nonstop flights are available from Dallas/Fort Worth to Raleigh-Durham.", "createdAt": "2026-07-19T17:25:00.000Z" },
+      { "id": "flight-3", "role": "user", "content": "Choose the first available flight for Monday.", "createdAt": "2026-07-19T17:30:00.000Z" },
+      { "id": "flight-4", "role": "assistant", "content": "The first available nonstop flight is American Airlines AA2366. DFW departure: 7:00 a.m. CDT on Monday, July 20, 2026. RDU arrival: 10:46 a.m. EDT.", "createdAt": "2026-07-19T17:36:00.000Z" }
+    ]
   }
 ]

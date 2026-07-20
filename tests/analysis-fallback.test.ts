@@ -51,6 +51,38 @@ describe("analysis fallback", () => {
     expect(analysis.discussionPoints.at(-1)).toContain("silver price");
   });
 
+  it("returns a compact travel widget for the travel fixture", () => {
+    const analysis = getFallbackAnalysis({
+      id: "tokyo-trip",
+      title: "Tokyo trip plan",
+      messages: [{ role: "user", content: "What is our Tokyo flight status?" }],
+    });
+
+    expect(analysis.suggestedWidget).toBe("travel");
+    expect(analysis.widgetData).toMatchObject({ type: "travel", destination: "Tokyo, Japan" });
+  });
+
+  it("turns a selected flight into a travel countdown", () => {
+    const analysis = getFallbackAnalysis({
+      id: "nvidia-valuation",
+      title: "NVIDIA valuation check",
+      messages: [
+        { role: "user", content: "DFW to RDU on Monday, July 20, 2026." },
+        {
+          role: "assistant",
+          content: "The first available flight is American Airlines AA2366. DFW departure: 7:00 a.m. CDT. RDU arrival: 10:46 a.m. EDT.",
+        },
+      ],
+    });
+
+    expect(analysis.suggestedWidget).toBe("travel");
+    expect(analysis.widgetData).toMatchObject({
+      type: "travel",
+      flightStatus: "AA2366 · Selected",
+      departureAt: "2026-07-20T07:00:00-05:00",
+    });
+  });
+
   it("serializes conversation text as payload data", () => {
     const input = buildConversationAnalysisInput({
       ...goldConversation,

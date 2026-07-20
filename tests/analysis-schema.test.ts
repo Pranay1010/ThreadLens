@@ -23,6 +23,7 @@ const validAnalysis = {
     "Discussed possible support levels",
   ],
   suggestedWidget: "market",
+  widgetData: { type: "market" },
   confidence: 0.96,
 } as const;
 
@@ -56,5 +57,23 @@ describe("conversationAnalysisSchema", () => {
     });
 
     expect(result.success).toBe(false);
+  });
+
+  it("accepts compact software widget data", () => {
+    const result = conversationAnalysisSchema.safeParse({
+      ...validAnalysis,
+      category: "software",
+      suggestedWidget: "software",
+      widgetData: {
+        type: "software",
+        milestone: "Beta release",
+        progress: 75,
+        blockers: ["Mobile QA"],
+        completedTasks: ["Widget routing"],
+        recentDecisions: ["Use fixture fallbacks"],
+      },
+    });
+
+    expect(result.success).toBe(true);
   });
 });

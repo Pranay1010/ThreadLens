@@ -6,6 +6,7 @@ import type { AnswerSource } from "@/lib/qa/schema";
 import type { Conversation } from "@/types/conversation";
 import type { MarketWidgetState } from "@/components/widgets/widget-state";
 import type { ConversationAnalysisState } from "@/components/hooks/use-conversation-analysis";
+import type { WidgetData } from "@/lib/analysis/schema";
 
 import { WidgetRenderer } from "@/components/widgets/widget-renderer";
 import { AskConversation } from "./ask-conversation";
@@ -14,8 +15,9 @@ import { ConversationMessage } from "./conversation-message";
 
 interface ConversationViewProps {
   conversation: Conversation;
-  suggestedWidget: "market" | "none";
+  suggestedWidget: "market" | "software" | "travel" | "job" | "none";
   marketState?: MarketWidgetState;
+  widgetData?: WidgetData;
   analysisState: ConversationAnalysisState;
   onRetryAnalysis: () => void;
   onQuestionStarted: (question: string) => void;
@@ -35,6 +37,7 @@ export function ConversationView({
   conversation,
   suggestedWidget,
   marketState,
+  widgetData,
   analysisState,
   onRetryAnalysis,
   onQuestionStarted,
@@ -67,7 +70,7 @@ export function ConversationView({
     <div className="flex min-h-0 flex-1 flex-col" key={conversation.id}>
       <div ref={scrollContainerRef} id="conversation-content" tabIndex={-1} className="min-h-0 flex-1 scroll-mt-4 overflow-y-auto outline-none">
         <div className="mx-auto w-full max-w-[56rem] px-5 pb-16 pt-7 sm:px-8 sm:pt-9 lg:px-10">
-          <WidgetRenderer suggestedWidget={suggestedWidget} marketState={marketState} />
+          <WidgetRenderer suggestedWidget={suggestedWidget} marketState={marketState} widgetData={widgetData} />
           <ConversationIndex
             conversation={conversation}
             state={analysisState}

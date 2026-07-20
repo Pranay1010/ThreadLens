@@ -103,6 +103,12 @@ export function Shell({
     analysisState.status === "ready"
       ? analysisState.analysis.suggestedWidget
       : fallbackWidget;
+  const widgetData =
+    analysisState.status === "ready"
+      ? analysisState.analysis.widgetData
+      : fallbackWidget === "market"
+        ? { type: "market" as const }
+        : { type: "none" as const };
   const primaryMarketEntity =
     analysisState.status === "ready"
       ? analysisState.analysis.entities.find(({ symbol }) => symbol)
@@ -278,6 +284,7 @@ export function Shell({
           conversation={selectedConversation}
           suggestedWidget={suggestedWidget}
           marketState={marketState}
+          widgetData={widgetData}
           analysisState={analysisState}
           onRetryAnalysis={retryAnalysis}
           onQuestionStarted={(question) => appendQuestion(selectedConversation.id, question)}
